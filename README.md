@@ -42,17 +42,3 @@ sections/best-sellers.liquid
 4. Add up to 3 **Collection** blocks and configure them.
 
 ---
-
-## 🔐 Demo Store
-
-Store URL:  
-https://store-test-swiper.myshopify.com
-
-Password:  
-`juja123`
-
----
-
-## 👤 Author
-
-Vyacheslav Yemets
